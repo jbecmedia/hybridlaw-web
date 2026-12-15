@@ -28,7 +28,7 @@
   <div class="wrap">
 
     <h1>Datenschutzerklärung</h1>
-    <p class="updated">Für die iPhone-App „Hybrid Law“ · Stand: 22. November 2026</p>
+    <p class="updated">Für die iPhone-App „Hybrid Law“ · Stand: 15. Dezember 2026</p>
 
     <div class="note">
       <strong>Die kurze Fassung:</strong> Hybrid Law erhebt keine Daten. Die App hat
@@ -57,7 +57,8 @@
       <li>Namen von Teilnehmerinnen und Teilnehmern, die du einem Workout zuordnest</li>
       <li>freie Notizen, die du zu einem Workout schreibst</li>
       <li>Vorlagen für wiederkehrende Workouts</li>
-      <li>Herzfrequenzwerte, sofern du sie aus Apple Health lädst (siehe Abschnitt 3)</li>
+      <li>Herzfrequenzwerte, sofern du sie aus Apple Health lädst (Abschnitt 3) oder mit
+          einem Pulsgeber aufzeichnest (Abschnitt 4)</li>
       <li>Einstellungen wie Sortierung, Filter und Ton-Schalter</li>
     </ul>
     <p>
@@ -81,18 +82,45 @@
       Weil die Pulsverläufe bewusst nicht im Backup liegen, sind sie nach einem
       Gerätewechsel oder einer Wiederherstellung nicht mehr vorhanden. Deine Workouts
       selbst bleiben erhalten. Wenn du die Pulsverläufe mitnehmen möchtest, erstelle
-      vorher eine Sicherung (Abschnitt 8) und wähle dort ausdrücklich „mit
+      vorher eine Sicherung (Abschnitt 9) und wähle dort ausdrücklich „mit
       Pulsdaten“.
     </p>
 
-    <h2>4. Fotos</h2>
+    <h2>4. Pulsgeber über Bluetooth</h2>
+    <p>
+      Diese Funktion gibt es ab Version 1.1. In älteren Versionen trifft dieser
+      Abschnitt noch nicht zu – dort kommt die Herzfrequenz ausschließlich aus Apple
+      Health (Abschnitt 3).
+    </p>
+    <p>
+      Du kannst einen Pulsgeber – einen Brustgurt oder ein anderes Gerät, das seine
+      Herzfrequenz sendet – direkt mit der App verbinden. Die Werte laufen dann während
+      des Trainings live mit. Dafür gilt:
+    </p>
+    <ul>
+      <li>Die App fragt die Bluetooth-Berechtigung <strong>erst ab, wenn du die Geräte-Auswahl öffnest</strong>. Vorher sucht sie nichts. Ist bereits ein Gerät gekoppelt, verbindet sie sich zu Beginn eines Trainings von allein wieder damit.</li>
+      <li>Gesucht wird <strong>nur nach Geräten, die Herzfrequenz senden</strong>, und nur, solange die Auswahl geöffnet ist – längstens 30 Sekunden.</li>
+      <li>Gelesen wird <strong>ausschließlich der Herzfrequenzwert</strong> und, falls das Gerät es meldet, ob Hautkontakt besteht. Weitere Dienste des Geräts werden nicht ausgelesen, und die App schreibt nichts auf das Gerät.</li>
+      <li>Die Verbindung besteht <strong>unmittelbar zwischen deinem iPhone und dem Pulsgeber</strong>. Es wird kein Konto beim Hersteller benötigt, keine Schnittstelle des Herstellers benutzt und nichts über das Internet übertragen.</li>
+      <li>Auf dem Gerät gespeichert werden der Name des Pulsgebers und die Kennung, die iOS ihm zuordnet – damit die Verbindung beim nächsten Training ohne Suchen zustande kommt. Du kannst beides in den Einstellungen mit „Gerät vergessen“ löschen.</li>
+      <li>Die aufgezeichneten Werte liegen wie die aus Apple Health <strong>verschlüsselt auf dem Gerät</strong> und sind <strong>vom iCloud- und iTunes-Backup ausgenommen</strong>.</li>
+      <li>Du kannst die Funktion in den Einstellungen <strong>vollständig abschalten</strong>. Dann wird nichts gesucht, nichts verbunden und keine Herzfrequenz aufgezeichnet.</li>
+    </ul>
+    <p>
+      Während ein Training läuft, hält die App die Verbindung auch bei gesperrtem
+      Bildschirm – sonst bekäme die Aufzeichnung dort Lücken, wo du trainierst. Diese
+      Möglichkeit nutzt sie ausschließlich dafür: Im Hintergrund wird nicht nach
+      Geräten gesucht, und ohne laufendes Training wird nichts aufgezeichnet.
+    </p>
+
+    <h2>5. Fotos</h2>
     <p>
       Wenn du dein Workout-Bild in der Fotos-Mediathek sicherst, fragt iOS eine
       Berechtigung ab. Sie ist auf <strong>Hinzufügen</strong> beschränkt: Die App legt
       ein Bild an und kann deine vorhandenen Fotos weder lesen noch verändern.
     </p>
 
-    <h2>5. Zwischenablage und Teilen</h2>
+    <h2>6. Zwischenablage und Teilen</h2>
     <p>
       Kopierst du dein Workout-Bild, landet es in der Zwischenablage deines Geräts –
       ausdrücklich nur dort: Die App schließt die geräteübergreifende Zwischenablage
@@ -102,7 +130,7 @@
       entscheidest du – dort gelten dann die Bestimmungen des jeweiligen Dienstes.
     </p>
 
-    <h2>6. Schlüsselbund</h2>
+    <h2>7. Schlüsselbund</h2>
     <p>
       Beim allerersten Start legt die App im Schlüsselbund deines Geräts einen
       Zeitstempel ab, um später erkennen zu können, dass du die App schon früh genutzt
@@ -110,7 +138,7 @@
       Angaben, ist auf dein Gerät beschränkt und wird nicht übertragen.
     </p>
 
-    <h2>7. Speicherung, Schutz und Löschung</h2>
+    <h2>8. Speicherung, Schutz und Löschung</h2>
     <p>
       Die Daten liegen im geschützten Speicherbereich der App auf deinem Gerät und sind
       durch die Dateiverschlüsselung von iOS geschützt. Workouts und Vorlagen sind Teil
@@ -124,10 +152,10 @@
     </p>
     <p>
       Eine Ausnahme bildet die Sicherungsdatei, die du selbst erzeugen kannst: Sie
-      verlässt den geschützten Bereich der App. Was dort gilt, steht in Abschnitt 8.
+      verlässt den geschützten Bereich der App. Was dort gilt, steht in Abschnitt 9.
     </p>
 
-    <h2>8. Sicherung: Export und Import</h2>
+    <h2>9. Sicherung: Export und Import</h2>
     <p>
       In den Einstellungen der App kannst du deinen Bestand als Datei sichern und eine
       solche Datei später wieder einlesen. Das geschieht ausschließlich auf deine
@@ -142,7 +170,7 @@
       <li>Nach dem Teilen wird die Datei aus dem Zwischenspeicher der App entfernt.</li>
     </ul>
 
-    <h2>9. Keine Weitergabe, keine Analyse, keine Werbung</h2>
+    <h2>10. Keine Weitergabe, keine Analyse, keine Werbung</h2>
     <p>
       Die App enthält keine Analyse- oder Tracking-Werkzeuge, keine Werbenetzwerke und
       keine Bibliotheken von Drittanbietern. Es findet kein Tracking im Sinne der
@@ -150,7 +178,7 @@
       technisch schon deshalb nicht, weil die App gar nicht auf das Internet zugreift.
     </p>
 
-    <h2>10. Bezug über den App Store</h2>
+    <h2>11. Bezug über den App Store</h2>
     <p>
       Der Download und die Installation laufen über den App Store. Dabei verarbeitet
       Apple Daten in eigener Verantwortung, etwa zu Käufen, Downloads und – sofern du dem
@@ -159,7 +187,7 @@
       von Apple</a>.
     </p>
 
-    <h2>11. Deine Rechte</h2>
+    <h2>12. Deine Rechte</h2>
     <p>
       Dir stehen nach der DSGVO die Rechte auf Auskunft, Berichtigung, Löschung,
       Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch zu, ebenso das
@@ -173,11 +201,11 @@
     </p>
     <p>
       Das Recht auf <strong>Datenübertragbarkeit</strong> kannst du dir selbst erfüllen:
-      Die Sicherung aus Abschnitt 8 gibt dir deinen gesamten Bestand als lesbare
+      Die Sicherung aus Abschnitt 9 gibt dir deinen gesamten Bestand als lesbare
       JSON-Datei in die Hand, ohne dass du uns darum bitten musst.
     </p>
 
-    <h2>12. Änderungen</h2>
+    <h2>13. Änderungen</h2>
     <p>
       Wird die App um Funktionen erweitert, die etwas an der Datenverarbeitung ändern,
       wird diese Erklärung vorher angepasst. Das Datum oben zeigt den aktuellen Stand.
