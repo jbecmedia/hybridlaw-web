@@ -28,7 +28,7 @@
   <div class="wrap">
 
     <h1>Datenschutzerklärung</h1>
-    <p class="updated">Für die iPhone-App „Hybrid Law“ · Stand: 15. Dezember 2026</p>
+    <p class="updated">Für die iPhone-App „Hybrid Law“ · Stand: 26. Dezember 2026</p>
 
     <div class="note">
       <strong>Die kurze Fassung:</strong> Hybrid Law erhebt keine Daten. Die App hat
@@ -74,7 +74,7 @@
     <ul>
       <li>Der Zugriff ist <strong>ausschließlich lesend</strong>. Die App schreibt niemals etwas nach Apple Health zurück.</li>
       <li>Gelesen wird <strong>nur die Herzfrequenz</strong>, und nur für den Zeitraum des jeweiligen Trainings.</li>
-      <li>Der Zugriff erfolgt erst, wenn du ihn aktiv auslöst, und nur mit deiner Freigabe in iOS. Du kannst sie jederzeit in den iOS-Einstellungen unter „Datenschutz &amp; Sicherheit → Health“ widerrufen.</li>
+      <li>Der erste Zugriff erfolgt erst, wenn du ihn aktiv auslöst, und nur mit deiner Freigabe in iOS. Sind die Werte danach noch unvollständig, etwa weil eine Uhr verzögert überträgt, fragt die App sie beim Öffnen dieses Workouts von allein noch einmal ab. Bei Workouts aus einer eingelesenen Sicherung tut sie das nicht. Die Freigabe kannst du jederzeit in den iOS-Einstellungen unter „Datenschutz &amp; Sicherheit → Health“ widerrufen.</li>
       <li>Die geladenen Werte werden <strong>verschlüsselt auf dem Gerät</strong> abgelegt und <strong>vom iCloud- und iTunes-Backup ausgenommen</strong>. Gesundheitsdaten verlassen dein Gerät damit auch dann nicht, wenn du ein Backup anlegst.</li>
       <li>Die App funktioniert vollständig, wenn du den Zugriff verweigerst – dann fehlt lediglich die Puls-Auswertung.</li>
     </ul>
@@ -98,21 +98,32 @@
       des Trainings live mit. Dafür gilt:
     </p>
     <ul>
-      <li>Die App fragt die Bluetooth-Berechtigung <strong>erst ab, wenn du die Geräte-Auswahl öffnest</strong>. Vorher sucht sie nichts. Ist bereits ein Gerät gekoppelt, verbindet sie sich zu Beginn eines Trainings von allein wieder damit.</li>
-      <li>Gesucht wird <strong>nur nach Geräten, die Herzfrequenz senden</strong>, und nur, solange die Auswahl geöffnet ist – längstens 30 Sekunden.</li>
+      <li>Die App fragt die Bluetooth-Berechtigung <strong>erst ab, wenn du die Geräte-Auswahl öffnest</strong>. Ist bereits ein Gerät gekoppelt, verbindet sie sich von allein wieder damit, sobald du ein noch nicht beendetes Workout öffnest. Hast du ein neues iPhone aus einem Backup eingerichtet, kann iOS deshalb schon in diesem Moment nach der Berechtigung fragen.</li>
+      <li>Gesucht wird <strong>nur nach Geräten, die Herzfrequenz senden</strong>, in der Regel nur, solange die Auswahl geöffnet ist, und längstens 30 Sekunden (beim Wiederverbinden während eines Trainings bis zu 60, siehe unten). Ohne geöffnete Auswahl kann eine Suche in zwei Fällen starten: wenn Bluetooth eingeschaltet wird, während die App läuft und Bluetooth seit ihrem Start schon benutzt hat, oder wenn iOS das gekoppelte Gerät nicht mehr kennt. Gefundene Geräte stehen dabei nur vorübergehend im Arbeitsspeicher. Verbunden wird keines davon, solange du es nicht antippst.</li>
       <li>Gelesen wird <strong>ausschließlich der Herzfrequenzwert</strong> und, falls das Gerät es meldet, ob Hautkontakt besteht. Weitere Dienste des Geräts werden nicht ausgelesen, und die App schreibt nichts auf das Gerät.</li>
       <li>Die Verbindung besteht <strong>unmittelbar zwischen deinem iPhone und dem Pulsgeber</strong>. Es wird kein Konto beim Hersteller benötigt, keine Schnittstelle des Herstellers benutzt und nichts über das Internet übertragen.</li>
-      <li>Auf dem Gerät gespeichert werden der Name des Pulsgebers und die Kennung, die iOS ihm zuordnet – damit die Verbindung beim nächsten Training ohne Suchen zustande kommt. Du kannst beides in den Einstellungen mit „Gerät vergessen“ löschen.</li>
+      <li>Auf dem Gerät gespeichert werden der Name des Pulsgebers und die Kennung, die iOS ihm zuordnet – damit die Verbindung beim nächsten Training ohne Suchen zustande kommt. Diese beiden Angaben löschst du in den Einstellungen mit „Gerät vergessen“.</li>
+      <li>Der <strong>Name des Pulsgebers steht außerdem in jedem Workout</strong>, das du mit ihm aufgezeichnet hast, damit du die Quelle der Kurve siehst. Dort bleibt er auch nach „Gerät vergessen“ stehen, bis das Workout endgültig gelöscht ist. Er ist Teil deines Geräte-Backups und jeder Sicherung (Abschnitt 9). Manche Geräte tragen eine Seriennummer oder einen selbst vergebenen Namen.</li>
       <li>Die aufgezeichneten Werte liegen wie die aus Apple Health <strong>verschlüsselt auf dem Gerät</strong> und sind <strong>vom iCloud- und iTunes-Backup ausgenommen</strong>.</li>
-      <li>Du kannst die Funktion in den Einstellungen <strong>vollständig abschalten</strong>. Dann wird nichts gesucht, nichts verbunden und keine Herzfrequenz aufgezeichnet.</li>
+      <li>Du kannst die Funktion in den Einstellungen <strong>vollständig abschalten</strong>. Dann wird nichts verbunden und über Bluetooth keine Herzfrequenz aufgezeichnet. Eine Suche von längstens 30 Sekunden kann in Version 1.1 noch starten, wenn du danach Bluetooth aus- und wieder einschaltest, ohne die App vorher zu beenden.</li>
     </ul>
     <p>
       Während ein Training läuft, hält die App die Verbindung auch bei gesperrtem
       Bildschirm – sonst bekäme die Aufzeichnung dort Lücken, wo du trainierst. Reißt
-      die Verbindung dabei ab, sucht die App gezielt nach diesem einen Gerät, um sie
-      wiederherzustellen – längstens 60 Sekunden, danach gibt sie auf und sagt es dir.
-      Nach anderen Geräten wird dabei nicht gesucht, und ohne laufendes Training wird
-      nichts aufgezeichnet.
+      die Verbindung ab, wartet die App darauf, dass genau dieses Gerät wieder
+      erreichbar ist. Dafür gibt es keine feste Zeitgrenze. Nur wenn iOS das Gerät nicht
+      mehr kennt, sucht die App stattdessen bis zu 60 Sekunden nach Geräten, die
+      Herzfrequenz senden.
+    </p>
+    <p>
+      Eine Aufzeichnung beginnt erst, wenn du ein Workout startest oder ein laufendes
+      fortsetzt. Mit dem Ende des Workouts wird die Verbindung in Version 1.1
+      <strong>nicht automatisch getrennt</strong>. Bis du beim Abschluss über die Pulskurve
+      entscheidest, können weitere Werte im Arbeitsspeicher ankommen. Erscheint diese Frage
+      nicht oder verlässt du den Schritt vorher, kann das auch länger dauern. Gespeichert
+      werden solche Werte nur, wenn du „Puls übernehmen“ wählst oder ein anderes, noch
+      laufendes Workout fortsetzt. Die Verbindung endet, wenn du die App beendest, die
+      Funktion abschaltest oder „Gerät vergessen“ wählst.
     </p>
 
     <h2>5. Fotos</h2>
@@ -123,6 +134,11 @@
     </p>
 
     <h2>6. Zwischenablage und Teilen</h2>
+    <p>
+      Liegt zu einem Workout eine Pulskurve vor, zeigt das Workout-Bild auch deine
+      durchschnittliche und deine höchste Herzfrequenz. Du siehst das Bild, bevor du es
+      sicherst, kopierst oder teilst.
+    </p>
     <p>
       Kopierst du dein Workout-Bild, landet es in der Zwischenablage deines Geräts –
       ausdrücklich nur dort: Die App schließt die geräteübergreifende Zwischenablage
@@ -144,13 +160,16 @@
     <p>
       Die Daten liegen im geschützten Speicherbereich der App auf deinem Gerät und sind
       durch die Dateiverschlüsselung von iOS geschützt. Workouts und Vorlagen sind Teil
-      deines Geräte-Backups, damit sie einen Gerätewechsel überstehen; die aus Apple
-      Health gelesenen Pulswerte sind davon ausgenommen.
+      deines Geräte-Backups, damit sie einen Gerätewechsel überstehen; die
+      Pulsverläufe sind davon ausgenommen, egal ob sie aus Apple Health oder von einem
+      Pulsgeber stammen.
     </p>
     <p>
       Du löschst einzelne Workouts in der App – sie liegen dann 30 Tage im Papierkorb und
-      werden danach endgültig entfernt. Löschst du die App vom Gerät, werden sämtliche
-      Daten mit entfernt.
+      werden beim nächsten Start der App danach endgültig entfernt. Löschst du die App vom
+      Gerät, werden deine Workouts, Vorlagen, Pulsverläufe und Einstellungen mit entfernt.
+      Nur der Zeitstempel im Schlüsselbund (Abschnitt 7) kann dabei erhalten bleiben.
+      Backups und Sicherungsdateien, die du vorher angelegt hast, bleiben ebenfalls bestehen.
     </p>
     <p>
       Eine Ausnahme bildet die Sicherungsdatei, die du selbst erzeugen kannst: Sie
@@ -166,6 +185,7 @@
     </p>
     <ul>
       <li>Die Sicherung enthält deine Workouts und Vorlagen. <strong>Pulsverläufe nur dann, wenn du das beim Export ausdrücklich auswählst.</strong></li>
+      <li>Auch Workouts, die noch im <strong>Papierkorb</strong> liegen, sind enthalten. Der <strong>Name des Pulsgebers</strong> steht bei damit aufgezeichneten Workouts auch dann in der Datei, wenn du „Ohne Pulsdaten“ wählst.</li>
       <li><strong>Das Ziel wählst du</strong>, nicht die App: iOS zeigt das übliche Teilen-Blatt, und du entscheidest, wohin die Datei geht.</li>
       <li>Sobald die Datei den geschützten Bereich der App verlässt, gelten <strong>die Regeln des Zielorts</strong>. Eine Sicherung in einem Cloud-Speicher oder einem Messenger liegt außerhalb unseres Einflusses und ist nicht mehr durch die Dateiverschlüsselung der App geschützt. Lege sie nur dort ab, wo du ihr vertraust – besonders, wenn sie Pulsdaten enthält.</li>
       <li>Beim Einlesen wird <strong>nichts überschrieben</strong>: Vorhandene Einträge bleiben unverändert, nur Neues kommt hinzu.</li>
